@@ -1,0 +1,10 @@
+{
+  "name": "futureready-quick-check",
+  "version": "1.0.0",
+  "description": "Free FutureReady AI Career Quick Check chatbot — Vercel-hosted, Anthropic-powered",
+  "private": true,
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "type": "module"
+}
